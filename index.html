@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedro · Currículum Vitae</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       TU CURRÍCULUM — edita el texto directamente en este archivo.
+       Los colores están en estilo.css y la animación en script.js.
+       ============================================================ -->
+  <main class="cv">
+
+    <!-- ===== COLUMNA LATERAL: contacto, habilidades, idiomas ===== -->
+    <aside class="lado">
+     <div class="foto-contenedor">
+  <img class="foto" src="pedro1.jpeg" alt="perfil">
+</div>
+      <h3>Contacto</h3>
+      <ul class="contacto">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Torreon, Mexico</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg><span>8713474016</span></li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span>pyter0041@gmail.com</span></li>
+      </ul>
+
+      <!-- Habilidades: cambia el número de data-nivel (0 a 100)
+           y el porcentaje visible para ajustar cada barra. -->
+      <h3>Habilidades</h3>
+      <div class="hab"><div class="hab-cab"><span>Comunicación</span><span class="pct">90%</span></div><div class="barra-nivel"><span data-nivel="90" style="width:90%"></span></div></div>
+        <div class="hab"><div class="hab-cab"><span>Trabajo en equipo</span><span class="pct">85%</span></div><div class="barra-nivel"><span data-nivel="85" style="width:85%"></span></div></div>
+        <div class="hab"><div class="hab-cab"><span>Computación</span><span class="pct">75%</span></div><div class="barra-nivel"><span data-nivel="75" style="width:75%"></span></div></div>
+
+      <h3>Idiomas</h3>
+      <ul class="idiomas">
+        <li><span>Español</span><span class="nivel">Nativo</span></li>
+          <li><span>Inglés</span><span class="nivel">Básico</span></li>
+      </ul>
+    </aside>
+
+    <!-- ===== COLUMNA PRINCIPAL ===== -->
+    <section class="principal">
+      <h1>Pedro Rivera Najera</h1>
+      <p class="profesion">operador de maquina</p>
+
+      <h2>Perfil</h2>
+      <p class="perfil">Tengo la disposicion necesaria para realizar el trabajo que se solicita y hacerlo de la mejor manera. Dos o tres líneas claras bastan para que quien lo lea quiera seguir conociéndote.</p>
+
+      <!-- Experiencia: copia un bloque <div class="puesto">…</div>
+           completo y pégalo para agregar otro trabajo. -->
+      <h2>Experiencia</h2>
+      <div class="puesto">
+          <div class="puesto-cab"><h4>Puesto de trabajo <span class="empresa">· mastertrim</span></h4><span class="periodo">2013- 2026 — Actualidad</span></div>
+          <p>En el trascurso de 13 años desempeñe mi trabajo de manera eficaz como operador de costura.</p>
+        </div>
+        <div class="puesto">
+          <div class="puesto-cab"><h4>Puesto anterior <span class="empresa">· Otra empresa</span></h4><span class="periodo">2020 — 2022</span></div>
+          <p>Otro logro concreto, con números si puedes: por ejemplo, atendí a 30 clientes al día o reduje los tiempos de entrega.</p>
+        </div>
+
+      <!-- Educación: copia un bloque <div class="estudio">…</div>
+           completo para agregar otros estudios. -->
+      <h2>Educación</h2>
+      <div class="estudio"><div><h4>Nombre de tus estudios</h4><span class="escuela">Escuela o institución</span></div><span class="periodo">2018 — 2022</span></div>
+
+      <footer>© <span id="anio"></span>pedro</footer>
+    </section>
+  </main>
+
+  <button class="imprimir" id="btn-imprimir" type="button">Imprimir / guardar como PDF</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
